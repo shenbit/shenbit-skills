@@ -1,0 +1,17 @@
+# Placeholder for project-specific configurations
+# Copy and rename this file to your project name, e.g., myproject.yaml
+# Then configure your database connections
+
+# Example:
+# project:
+#   name: myproject
+#   description: My Project
+#
+# datasources:
+#   - name: main
+#     description: Main database
+#     host: ${DB_HOST}
+#     port: 3306
+#     database: mydb
+#     username: ${DB_USER}
+#     password: ${DB_PASSWORD}

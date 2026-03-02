@@ -1,0 +1,14 @@
+# Default settings
+default:
+  project: 
+  env: dev
+  datasource: main
+
+# Available environments
+environments:
+  - name: dev
+    description: Development environment
+  - name: test
+    description: Test environment
+  - name: prod
+    description: Production environment

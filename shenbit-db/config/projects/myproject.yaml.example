@@ -1,0 +1,15 @@
+# Example project configuration
+# Copy this file and customize for your project
+
+project:
+  name: myproject
+  description: My Project
+
+datasources:
+  - name: main
+    description: Main database
+    host: ${DB_MYPROJECT_MAIN_HOST}
+    port: 3306
+    database: myproject
+    username: ${DB_MYPROJECT_MAIN_USER}
+    password: ${DB_MYPROJECT_MAIN_PASSWORD}
